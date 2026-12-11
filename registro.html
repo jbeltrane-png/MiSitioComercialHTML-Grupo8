@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registro | Aroma Andino</title>
+</head>
+<body>
+  <header>
+    <img src="img/logo.png" alt="Aroma Andino: taza humeante y grano de café" width="225">
+    <h1>Registro</h1>
+    <nav aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="registro.html">Registro</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Registro de práctica</h2>
+      <p>Utiliza datos inventados. El formulario valida los campos en tu navegador.</p>
+      <dialog open aria-label="Registro simulado">
+        <form method="dialog" autocomplete="off">
+          <p>
+            <label for="nombre">Nombres y apellidos (obligatorio)</label>
+            <input id="nombre" type="text" required>
+          </p>
+          <p>
+            <label for="correo">Correo (obligatorio)</label>
+            <input id="correo" type="email" required>
+          </p>
+          <p>
+            <label for="edad">Edad (18 a 100 años)</label>
+            <input id="edad" type="number" min="18" max="100">
+          </p>
+          <p>
+            <label for="telefono">Teléfono</label>
+            <input id="telefono" type="tel">
+          </p>
+          <p>
+            <label for="clave">Contraseña de prueba (mínimo 8 caracteres, obligatoria)</label>
+            <input id="clave" type="password" minlength="8" required>
+          </p>
+          <p>
+            <label for="fecha">Fecha de nacimiento</label>
+            <input id="fecha" type="date">
+          </p>
+          <p>
+            <label for="categoria">Categoría de interés</label>
+            <select id="categoria">
+              <option>Bebidas calientes</option>
+              <option>Bebidas frías</option>
+              <option>Postres</option>
+            </select>
+          </p>
+          <fieldset>
+            <legend>Género</legend>
+            <input type="radio" id="mujer" name="genero" value="mujer">
+            <label for="mujer">Mujer</label>
+            <input type="radio" id="hombre" name="genero" value="hombre">
+            <label for="hombre">Hombre</label>
+            <input type="radio" id="reserva" name="genero" value="reserva">
+            <label for="reserva">Prefiero no indicar</label>
+          </fieldset>
+          <p>
+            <label for="comentarios">Comentarios</label><br>
+            <textarea id="comentarios" rows="3" cols="30"></textarea>
+          </p>
+          <p>
+            <input type="checkbox" id="terminos" required>
+            <label for="terminos">Acepto los términos de esta práctica (obligatorio).</label>
+          </p>
+          <button type="submit">Registrar</button>
+          <button type="reset">Limpiar</button>
+        </form>
+      </dialog>
+      <p>Al completar el registro se cierra el formulario.
+        <a href="registro.html">Abrir un formulario nuevo</a>.</p>
+    </section>
+  </main>
+  <footer>
+    <p>Aroma Andino · Cafetería y pastelería · Proyecto académico del grupo 8</p>
+  </footer>
+</body>
+</html>
